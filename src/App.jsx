@@ -115,7 +115,7 @@ const ARTICLES = [
     niche: "health",
     nicheLabel: "Healthcare & HealthTech",
     color: "#10B981",
-    link: "",
+    link: "https://docs.google.com/document/d/1sxKorqyMvLEJxooIvbGBXtAx35dfa1HmZAKXf7d6tRA/edit?tab=t.0#heading=h.8cc0h5xusenf",
     title:
       "How AI Is Transforming Predictive Diagnostics in Modern Telehealth Platforms",
     keyword: "AI predictive diagnostics telehealth",
