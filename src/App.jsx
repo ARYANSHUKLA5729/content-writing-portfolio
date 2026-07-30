@@ -90,7 +90,7 @@ const ARTICLES = [
     color: "#0D9488",
     // Paste the live URL for this article here (Medium, your blog, Google Doc, etc.)
     // Leave as "" to hide the "Read full article" link.
-    link: "",
+    link: "https://docs.google.com/document/d/1sxKorqyMvLEJxooIvbGBXtAx35dfa1HmZAKXf7d6tRA/edit?tab=t.0#heading=h.8cc0h5xusenf",
     title:
       "Retrieval-Augmented Generation (RAG) vs. Fine-Tuning: Which Architecture Fits Your Enterprise AI?",
     keyword: "RAG vs fine-tuning enterprise AI",
