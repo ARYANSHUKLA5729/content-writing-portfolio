@@ -90,7 +90,7 @@ const ARTICLES = [
     color: "#0D9488",
     // Paste the live URL for this article here (Medium, your blog, Google Doc, etc.)
     // Leave as "" to hide the "Read full article" link.
-    link: "https://docs.google.com/document/d/1sxKorqyMvLEJxooIvbGBXtAx35dfa1HmZAKXf7d6tRA/edit?tab=t.0#heading=h.8cc0h5xusenf",
+    link: "",
     title:
       "Retrieval-Augmented Generation (RAG) vs. Fine-Tuning: Which Architecture Fits Your Enterprise AI?",
     keyword: "RAG vs fine-tuning enterprise AI",
@@ -158,6 +158,81 @@ const ARTICLES = [
       "SELECT * is one of the most common silent performance regressions in production pipelines.",
       "Date-based partitioning keeps scan costs bounded as fact tables grow.",
       "Batch writes, not row-by-row upserts, when loading at pipeline scale.",
+    ],
+  },
+  {
+    id: "zomato-reels",
+    niche: "tech",
+    nicheLabel: "Enterprise Tech & Software",
+    color: "#0EA5E9",
+    link: "https://flossy-search-f1a.notion.site/Zomato-based-reel-application-3802f0d5f23180adbdd8e31b47869b3b",
+    title:
+      "How I Built a Scalable Reels-Based Food Discovery Backend Using Node.js, Express.js, MongoDB, and ImageKit",
+    keyword: "reels based food discovery backend nodejs",
+    volume: "—",
+    intent: "Technical case study",
+    meta:
+      "A backend engineering breakdown of building a Zomato-style, reels-based food discovery feed with Node.js, Express.js, MongoDB, and ImageKit for media delivery.",
+    excerpt: [
+      "Short-form video discovery feeds look simple from the outside, but the backend behind them has to handle high-frequency media uploads, fast feed retrieval, and a data model that can scale as content and users grow.",
+      "This piece walks through the architecture behind a Zomato-style reels feature — from the Express.js API layer and MongoDB schema design to how ImageKit was used to handle media storage, transformation, and delivery without bottlenecking the app.",
+      "It covers the real trade-offs made along the way: how the feed was structured for fast reads, how media processing was kept off the critical request path, and what changed once real usage patterns started to matter more than the initial design.",
+    ],
+    takeaways: [
+      "Feed-style features need a data model optimized for read speed, not just storage correctness.",
+      "Offloading media transformation to a dedicated service (ImageKit) keeps the core API fast.",
+      "MongoDB's document model fits content-feed data better than a rigid relational schema.",
+      "Designing for scale means separating what happens on upload from what happens on read.",
+    ],
+  },
+  {
+    id: "genai-news",
+    niche: "ai",
+    nicheLabel: "AI & ML",
+    color: "#0D9488",
+    link: "https://flossy-search-f1a.notion.site/Building-a-Gen-AI-News-Aggregator-with-Flask-Hugging-Face-BART-and-Python-NLP-3802f0d5f23180ff9013ffc198046e44",
+    title:
+      "Building a Gen AI News Aggregator with Flask, Hugging Face BART, and Python NLP",
+    keyword: "gen ai news aggregator hugging face bart",
+    volume: "—",
+    intent: "Technical case study",
+    meta:
+      "A walkthrough of building a generative AI news aggregator using Flask, Hugging Face's BART model for summarization, and Python NLP techniques for content processing.",
+    excerpt: [
+      "Aggregating news is easy. Aggregating news that's actually readable, deduplicated, and summarized well is a different problem — one that sits right at the intersection of NLP and product design.",
+      "This piece covers how a Flask-based news aggregator was built around Hugging Face's BART model for abstractive summarization, including how raw articles were cleaned, chunked, and fed through the summarization pipeline without losing key context.",
+      "It also digs into the practical NLP problems that show up once you're processing real news at volume: deduplicating near-identical stories, handling inconsistent source formatting, and keeping summarization latency reasonable for a live-facing product.",
+    ],
+    takeaways: [
+      "Abstractive summarization (BART) produces more readable output than extractive methods, at the cost of more compute.",
+      "Preprocessing and chunking strategy matters as much as the model choice for summarization quality.",
+      "Deduplication across sources is one of the harder, less-discussed problems in news aggregation.",
+      "Flask is a practical choice for wrapping an NLP pipeline behind a lightweight API.",
+    ],
+  },
+  {
+    id: "doc-search-pipeline",
+    niche: "ai",
+    nicheLabel: "AI & ML",
+    color: "#0D9488",
+    link: "https://flossy-search-f1a.notion.site/AI-Powered-Document-Search-Pipeline-Why-Traditional-Search-Is-No-Longer-Enough-3802f0d5f23180a9a535caf498c0afc5",
+    title:
+      "AI-Powered Document Search Pipeline: Why Traditional Search Is No Longer Enough",
+    keyword: "ai powered document search pipeline",
+    volume: "—",
+    intent: "Informational / technical",
+    meta:
+      "Why keyword-based document search breaks down at scale, and how an AI-powered search pipeline using embeddings and semantic retrieval solves what traditional search can't.",
+    excerpt: [
+      "Keyword search has a ceiling: it can only match what's literally written on the page. The moment a user's query and a document's phrasing diverge — different words, different structure, same meaning — traditional search starts failing silently.",
+      "This piece breaks down why semantic, embedding-based search closes that gap, and walks through the architecture of a document search pipeline built to understand meaning instead of just matching tokens.",
+      "It covers the practical pipeline stages: chunking documents for retrieval, generating embeddings, indexing for fast similarity search, and where a traditional keyword layer still earns its place alongside a semantic one.",
+    ],
+    takeaways: [
+      "Keyword search fails silently — it doesn't error, it just returns wrong or incomplete results.",
+      "Embedding-based retrieval matches on meaning, not exact wording.",
+      "Chunking strategy directly affects retrieval quality, often more than model choice does.",
+      "Hybrid search (keyword + semantic) frequently outperforms either approach alone.",
     ],
   },
 ];
