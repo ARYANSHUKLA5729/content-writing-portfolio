@@ -140,7 +140,7 @@ const ARTICLES = [
     niche: "tech",
     nicheLabel: "Enterprise Tech & Software",
     color: "#0EA5E9",
-    link: "",
+    link: "https://docs.google.com/document/d/1FTlq-gz-xYySqhfZL1zF5JypxQO9P9zUR5__h4ewsAg/edit?usp=sharing",
     title:
       "Optimizing SQL Queries for Large-Scale Data Pipelines: A Developer's Guide",
     keyword: "optimize SQL queries data pipelines",
