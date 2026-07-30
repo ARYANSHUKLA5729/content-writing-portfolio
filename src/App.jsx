@@ -140,7 +140,7 @@ const ARTICLES = [
     niche: "tech",
     nicheLabel: "Enterprise Tech & Software",
     color: "#0EA5E9",
-    link: "https://docs.google.com/document/d/1FTlq-gz-xYySqhfZL1zF5JypxQO9P9zUR5__h4ewsAg/edit?usp=sharing",
+    link: "",
     title:
       "Optimizing SQL Queries for Large-Scale Data Pipelines: A Developer's Guide",
     keyword: "optimize SQL queries data pipelines",
@@ -323,17 +323,31 @@ function ArticleCard({ article, onOpen }) {
           {article.excerpt[0]}
         </p>
 
-        <button
-          onClick={() => onOpen(article)}
-          className="mt-auto inline-flex items-center gap-2 text-sm font-medium text-[#E7ECF4] group/btn"
-        >
-          Read sample excerpt
-          <ArrowRight
-            size={15}
-            className="transition-transform group-hover/btn:translate-x-1"
-            style={{ color: article.color }}
-          />
-        </button>
+        <div className="mt-auto flex items-center justify-between gap-3">
+          <button
+            onClick={() => onOpen(article)}
+            className="inline-flex items-center gap-2 text-sm font-medium text-[#E7ECF4] group/btn"
+          >
+            Read sample excerpt
+            <ArrowRight
+              size={15}
+              className="transition-transform group-hover/btn:translate-x-1"
+              style={{ color: article.color }}
+            />
+          </button>
+
+          {article.link && (
+            <a
+              href={article.link}
+              target="_blank"
+              rel="noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-lg border border-white/[0.12] text-[#97A6C2] hover:text-[#E7ECF4] hover:border-white/[0.24] transition-colors shrink-0"
+            >
+              Live link <ExternalLink size={13} />
+            </a>
+          )}
+        </div>
       </div>
     </div>
   );
